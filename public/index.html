@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dictionary Lookup App</title>
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <h1>Dictionary Lookup</h1>
+      <p class="tagline">
+        Type an English word to see its pronunciation and definitions.
+      </p>
+    </header>
+
+    <main class="main-content">
+      <section class="search-card" aria-label="Dictionary search">
+        <form id="lookup-form">
+          <label for="word-input" class="input-label">
+            Enter a word
+          </label>
+          <div class="input-row">
+            <input
+              type="text"
+              id="word-input"
+              name="word"
+              placeholder="Example: philosophy"
+              autocomplete="off"
+              required
+            />
+            <button type="submit" id="search-btn">
+              Search
+            </button>
+          </div>
+        </form>
+
+        <p id="status-message" class="status-message" aria-live="polite"></p>
+
+        <section id="results" class="results" aria-live="polite"></section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built with
+        <a href="https://dictionaryapi.dev/" target="_blank" rel="noreferrer">
+          Free Dictionary API
+        </a>
+      </p>
+      <p>
+        View the code on
+        <a
+          href="https://github.com/Fazik9/Dictionaryfaz"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+        </a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
